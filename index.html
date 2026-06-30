@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaSify - Interactive Product Experience Platform</title>
+    <!-- Google Fonts (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Yahan hamara saara content aayega -->
+     <!-- ==========================================
+     NAV BAR SECTION
+     ========================================== -->
+<header class="header">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-cubes logo-icon"></i>
+            <span>SaaSify</span>
+        </div>
+        
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+            <!-- Theme Toggle Button -->
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle Theme">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+            <a href="#contact" class="btn-primary">Get Started</a>
+        </div>
+    </nav>
+</header>
+<!-- ==========================================
+     HERO SECTION
+     ========================================== -->
+<section class="hero-section">
+    <div class="hero-container">
+        <h1 class="hero-title">
+            Scale Your SaaS Operations <span class="highlight-text">Effortlessly</span>
+        </h1>
+        <p class="hero-subtitle">
+            The all-in-one product experience platform built to optimize workflows, track real-time analytics, and boost team collaboration.
+        </p>
+        <div class="hero-actions">
+            <a href="#contact" class="btn-primary btn-large">Start Free Trial</a>
+            <a href="#features" class="btn-secondary btn-large">Watch Demo <i class="fa-solid fa-play"></i></a>
+        </div>
+        
+        <!-- Product Preview Container -->
+        <div class="product-preview-container">
+            <div class="mockup-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+            <div class="mockup-body">
+                <!-- Hum CSS grids se aik clean dashboard placeholder banayein gay -->
+                <div class="mockup-sidebar"></div>
+                <div class="mockup-content">
+                    <div class="mockup-chart-row">
+                        <div class="mockup-chart"></div>
+                        <div class="mockup-chart"></div>
+                    </div>
+                    <div class="mockup-table"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="stats-section">
+    <div class="stats-container">
+        <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <h2 class="stat-number" data-target="15000">0</h2>
+            <p class="stat-label">Active Users</p>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h2 class="stat-number" data-target="99">0</h2>
+            <p class="stat-label">Uptime Percentage</p>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon"><i class="fa-solid fa-globe"></i></div>
+            <h2 class="stat-number" data-target="45">0</h2>
+            <p class="stat-label">Supported Countries</p>
+        </div>
+    </div>
+</section>
+<section id="features" class="features-section">
+    <div class="section-header">
+        <span class="section-tagline">Core Features</span>
+        <h2 class="section-title">Everything you need to scale fast</h2>
+        <p class="section-subtitle">Discover powerful tools designed to optimize your workspace and maximize production efficiency.</p>
+    </div>
+
+    <div class="features-grid">
+        <div class="feature-card">
+            <div class="feature-icon-box"><i class="fa-solid fa-bolt"></i></div>
+            <h3 class="feature-card-title">Lightning Fast Analytics</h3>
+            <p class="feature-card-desc">Get real-time insights with ultra-low latency dashboards and structured reports.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon-box"><i class="fa-solid fa-shield-halved"></i></div>
+            <h3 class="feature-card-title">Advanced Security</h3>
+            <p class="feature-card-desc">Production-grade security compliance keeping your enterprise data fully encrypted.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon-box"><i class="fa-solid fa-layer-group"></i></div>
+            <h3 class="feature-card-title">Seamless Integration</h3>
+            <p class="feature-card-desc">Connect with your existing software stack via easy API integration frameworks.</p>
+        </div>
+    </div>
+</section>
+<section id="pricing" class="pricing-section">
+    <div class="section-header">
+        <span class="section-tagline">Flexible Plans</span>
+        <h2 class="section-title">Transparent Pricing for Everyone</h2>
+        <p class="section-subtitle">Choose a plan that fits your production size. Save 20% with yearly billing.</p>
+        
+        <div class="toggle-container">
+            <span id="billing-monthly" class="toggle-label active">Monthly</span>
+            <label class="switch">
+                <input type="checkbox" id="pricing-toggle">
+                <span class="slider round"></span>
+            </label>
+            <span id="billing-yearly" class="toggle-label">Yearly <span class="discount-badge">Save 20%</span></span>
+        </div>
+    </div>
+
+    <div class="pricing-grid">
+        <div class="pricing-card">
+            <h3 class="plan-name">Starter</h3>
+            <p class="plan-desc">Perfect for small teams and individuals starting out.</p>
+            <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="price-amount" id="price-starter" data-monthly="19" data-yearly="15">19</span>
+                <span class="billing-type" id="type-starter">/mo</span>
+            </div>
+            <ul class="plan-features">
+                <li><i class="fa-solid fa-check text-success"></i> up to 5 Team Members</li>
+                <li><i class="fa-solid fa-check text-success"></i> Basic Analytics Dashboard</li>
+                <li><i class="fa-solid fa-check text-success"></i> 10GB Secure Cloud Storage</li>
+                <li class="disabled"><i class="fa-solid fa-xmark text-danger"></i> Advanced API Access</li>
+            </ul>
+            <a href="#" class="btn-secondary plan-btn">Get Started</a>
+        </div>
+
+        <div class="pricing-card popular">
+            <div class="popular-badge">Most Popular</div>
+            <h3 class="plan-name">Pro Enterprise</h3>
+            <p class="plan-desc">Our most popular choice for fast-growing SaaS operations.</p>
+            <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="price-amount" id="price-pro" data-monthly="49" data-yearly="39">49</span>
+                <span class="billing-type" id="type-pro">/mo</span>
+            </div>
+            <ul class="plan-features">
+                <li><i class="fa-solid fa-check text-success"></i> Unlimited Team Members</li>
+                <li><i class="fa-solid fa-check text-success"></i> Advanced Real-time Analytics</li>
+                <li><i class="fa-solid fa-check text-success"></i> 100GB Secure Cloud Storage</li>
+                <li><i class="fa-solid fa-check text-success"></i> Full API Access Integration</li>
+            </ul>
+            <a href="#" class="btn-primary plan-btn">Upgrade to Pro</a>
+        </div>
+    </div>
+</section>
+<section id="testimonials" class="testimonials-section">
+    <div class="section-header">
+        <span class="section-tagline">User Reviews</span>
+        <h2 class="section-title">Trusted by Teams Worldwide</h2>
+        <p class="section-subtitle">See how modern engineering teams and businesses optimize their production workflows using our platform.</p>
+    </div>
+
+    <div class="testimonials-grid">
+        <div class="testimonial-card">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+                "This platform completely transformed our development sprint cycles. Tracking analytics in real-time has helped us identify production bottlenecks instantly."
+            </p>
+            <div class="user-info">
+                <div class="user-avatar-placeholder">
+                    <i class="fa-solid fa-user-tie"></i>
+                </div>
+                <div>
+                    <h4 class="user-name">Sarah Jenkins</h4>
+                    <p class="user-role">Lead Software Engineer</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="rating-stars">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="review-text">
+                "The light/dark mode switch and fully responsive dashboard mockup allowed us to preview product experience metrics seamlessly on both mobile and desktop screens."
+            </p>
+            <div class="user-info">
+                <div class="user-avatar-placeholder">
+                    <i class="fa-solid fa-user-gear"></i>
+                </div>
+                <div>
+                    <h4 class="user-name">David Miller</h4>
+                    <p class="user-role">Product Operations Manager</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="faq" class="faq-section">
+    <div class="section-header">
+        <span class="section-tagline">Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Got questions about our platform or licensing? We have compiled responses to common queries.</p>
+    </div>
+
+    <div class="faq-container">
+        <div class="faq-item">
+            <button class="faq-question">
+                <span>Can I switch between monthly and yearly billing plans?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+                <p>Yes, absolutely! You can toggle or upgrade your billing cycle at any time directly through your dashboard account settings. Changes apply seamlessly to the next cycle.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                <span>Is my enterprise data fully secure on this platform?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+                <p>Security is our core priority. All stored production data is fully encrypted using enterprise-grade AES-256 protocols and complies fully with industry security standards.</p>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-question">
+                <span>Do you offer customer support for the Starter plan?</span>
+                <i class="fa-solid fa-chevron-down faq-icon"></i>
+            </button>
+            <div class="faq-answer">
+                <p>Yes, we provide standard email ticket support for Starter users. If you upgrade to our Pro Enterprise tier, you will gain access to 24/7 priority live chat and a dedicated manager.</p>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="contact" class="contact-section">
+    <div class="section-header">
+        <span class="section-tagline">Get Started</span>
+        <h2 class="section-title">Accelerate Your Production Today</h2>
+        <p class="section-subtitle">Ready to optimize your experience? Drop us a message and our engineering team will get in touch.</p>
+    </div>
+
+    <div class="contact-container">
+        <form id="lead-form" class="contact-form" novalidate>
+            <div class="form-group">
+                <label for="user-name">Full Name</label>
+                <input type="text" id="user-name" placeholder="John Doe" required>
+                <span class="error-msg" id="name-error">Name is required</span>
+            </div>
+
+            <div class="form-group">
+                <label for="user-email">Email Address</label>
+                <input type="email" id="user-email" placeholder="john@example.com" required>
+                <span class="error-msg" id="email-error">Please enter a valid email address</span>
+            </div>
+
+            <div class="form-group">
+                <label for="user-msg">Message (Optional)</label>
+                <textarea id="user-msg" rows="4" placeholder="Tell us about your team size or operations..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary form-submit-btn">
+                Submit Request <i class="fa-solid fa-arrow-right"></i>
+            </button>
+            
+            <div id="form-success" class="form-success-box">
+                <i class="fa-solid fa-circle-check"></i> Thank you! Your request has been successfully submitted.
+            </div>
+        </form>
+    </div>
+</section>
+<!-- ==========================================
+     FOOTER SECTION
+     ========================================== -->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-info">
+            <div class="logo">
+                <i class="fa-solid fa-cubes logo-icon"></i>
+                <span>SaaSify</span>
+            </div>
+            <p class="footer-desc">Optimizing production workflows and team operations globally.</p>
+        </div>
+        <div class="footer-socials">
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 SaaSify. All rights reserved. Built for TEYZIX CORE Internship.</p>
+    </div>
+</footer>
+
+<!-- Interactive Back-to-Top Button -->
+<button id="back-to-top" class="back-to-top-btn" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
